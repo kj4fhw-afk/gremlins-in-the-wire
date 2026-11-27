@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About and disclosure (Gremlins in the Wire)</title>
+  <meta name="description" content="Editorial rules, affiliate disclosure, and how sources are handled.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="index.html">
+        <h1>Gremlins in the Wire</h1>
+        <p class="tagline">Why Your Cable Hates You</p>
+      </a>
+      <p class="deck">A small, plain directory of answers about USB-C charging, cables, hubs, and docks. Useful first, clever second.</p>
+      <nav class="site" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="slow-charging.html">Slow charging</a>
+        <a href="cables-3a-5a.html">3A vs 5A cables</a>
+        <a href="hub-vs-dock.html">Hub vs dock</a>
+        <a href="hearsay.html">Unverified claims</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </header>
+    <main>
+
+      <article>
+        <h1>About this site, and a full disclosure</h1>
+        <p class="lede">Gremlins in the Wire is a small static site about everyday USB-C problems. The name is playful. The pages are not. We would rather send you back to a cable you already own than invent a reason to buy a new one.</p>
+        
+<aside class="disclosure" aria-label="Affiliate disclosure">
+  <p><strong>Affiliate disclosure.</strong> Some links on this site may be affiliate links. If you buy through one, the site may earn a commission, at no extra cost to you. No affiliate links are live yet. Until the site owner enrolls in a program, product links are marked <span class="placeholder">[placeholder]</span> and point to <code class="ph">#AFFILIATE-PLACEHOLDER</code>. As an Amazon Associate I earn from qualifying purchases. <a href="about.html">About and full disclosure</a>.</p>
+</aside>
+
+
+        <h2>What you will and will not find here</h2>
+        <p>Each guide answers one question. Factual claims about standards, wattages, and product behavior are tied to a source we opened: usually the <a href="https://www.usb.org/cable_connector">USB Implementers Forum (USB-IF)</a>, a manufacturer support page, or another primary document. Those links are collected in a Sources section on every guide.</p>
+        <p>This is not a test lab. We do not invent specifications, prices, reviews, quotes, or test results. If a price is ever mentioned, it will include where and when it was seen. As of November 27, 2026, these pages do not quote prices. We recommend product <em>types</em> and selection criteria, not a ranked list of models, unless a cited source is discussing a named product as an example.</p>
+        <p>Popular claims that we saw circulating, but could not verify, are collected on a separate <a href="hearsay.html">unverified claims</a> page. They are labeled “Unverified,” linked to the thread where we saw them, and kept out of the main guides.</p>
+
+        <h2>If you think something is wrong</h2>
+        <p>When this site is public, you can flag a possible error through the project’s GitHub issue form, <a href="https://github.com/kj4fhw-afk/gremlins-in-the-wire/issues/new?template=flag-claim.yml">Flag a claim</a>. Each sourced statement on the guides has a short claim id (for example, slow-01) in the page markup, also listed in <code>claims.json</code>. Include that id, the page, and, if you have one, a source URL. A flag that includes a link from the site’s trusted-source list (USB-IF, the manufacturer support pages the guides cite, or a recognized lab such as UL Solutions) is reviewed first. A flag with no source, or with a source not on that list, does not automatically take down a claim that has already passed review.</p>
+        <p>Items on the unverified-claims page are never removed automatically. Accounts created fewer than 30 days ago cannot trigger an automatic hide. After three flags from the same account on the same claim have been reviewed and not accepted, later flags from that account on that claim are closed. Automatic hides from flags that do not cite a trusted source are capped at 3 site-wide, 2 on one page, and 1 per flagging account, in any rolling 24 hours. A flag that cites a trusted source is reviewed first and is not counted against those caps. The processing workflow is not live until this repository is published with those files. This page will be updated if the reporting path changes.</p>
+
+        <h2>Affiliate disclosure</h2>
+        <p>When affiliate links eventually go live, clicking one and buying something may earn this site a commission. That is a material connection: it can affect how you weigh a recommendation. The U.S. Federal Trade Commission’s Guides Concerning Use of Endorsements and Testimonials in Advertising, at <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255">16 CFR Part 255</a>, say that when a connection between an endorser and a seller might materially affect the weight or credibility of the endorsement, and the audience would not reasonably expect that connection, it must be disclosed clearly and conspicuously (<a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255#255.5">16 CFR 255.5(a)</a>, current eCFR text as retrieved November 27, 2026). Example 11 in that same section describes a blogger who writes independently but includes affiliate links and receives a portion of the sale: those reviews should clearly and conspicuously disclose the compensation.</p>
+        <p><a href="https://affiliate-program.amazon.com/help/node/topic/GHQNZAU6669EZS98">Amazon Associates Central</a> (opened November 27, 2026) requires two things of participating sites: a legally compliant, clear, conspicuous disclosure near affiliate links or product reviews (Amazon’s examples include “(paid link),” “#ad,” or “#CommissionsEarned”), and this sentence, clearly and conspicuously on the site: “As an Amazon Associate I earn from qualifying purchases.” That sentence appears in the disclosure box on every page. Once a product link is live, it will also be marked next to the link itself.</p>
+        <p>Right now the product links are placeholders only. They are not tracking links and they do not send you to a store. The site owner still has to enroll in Amazon Associates, and optionally the eBay Partner Network, on their own. Until then, treat every <span class="placeholder">[placeholder]</span> as a reminder, not a shop window.</p>
+
+        <h2>Hosting and status</h2>
+        <p>These files are written as plain HTML and CSS so they can be hosted later on GitHub Pages from a project repository. The Pages root should be the folder that contains <code>index.html</code> and the <code>css/</code> directory, so the relative links keep working. As of November 27, 2026, this site has not been published and no accounts have been created for it here.</p>
+
+        <h2>Sources for this page</h2>
+        <ul class="sources">
+          <li><a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255">16 CFR Part 255, Guides Concerning Use of Endorsements and Testimonials in Advertising</a> (eCFR; § 255.5 and Example 11)</li>
+          <li><a href="https://affiliate-program.amazon.com/help/node/topic/GHQNZAU6669EZS98">Amazon Associates Central: identifying yourself as an Associate</a></li>
+          <li><a href="https://www.usb.org/cable_connector">USB-IF: Cables and Connectors</a> (linked as the standards body we use on the guides)</li>
+        </ul>
+        <p class="updated">Page drafted November 27, 2026, America/New_York (ET).</p>
+      </article>
+
+    </main>
+    
+<footer class="site">
+  <p>Gremlins in the Wire: Why Your Cable Hates You. A small, plain guide to USB-C charging, cables, hubs, and docks. Sources for these pages were opened on November 27, 2026, America/New_York (ET). Nothing here is a lab test.</p>
+  <p><a href="index.html">Home</a> · <a href="about.html">About &amp; disclosure</a> · <a href="hearsay.html">Unverified claims</a></p>
+</footer>
+
+  </div>
+  <script src="js/flags.js" defer></script>
+</body>
+</html>

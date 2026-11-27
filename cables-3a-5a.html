@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Do I need a 3A (60W) or 5A (100W / 240W) USB-C cable? (Gremlins in the Wire)</title>
+  <meta name="description" content="How USB-IF labels USB-C cables at 60W or 240W, and where 100W and 5A still appear.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="index.html">
+        <h1>Gremlins in the Wire</h1>
+        <p class="tagline">Why Your Cable Hates You</p>
+      </a>
+      <p class="deck">A small, plain directory of answers about USB-C charging, cables, hubs, and docks. Useful first, clever second.</p>
+      <nav class="site" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="slow-charging.html">Slow charging</a>
+        <a href="cables-3a-5a.html" aria-current="page">3A vs 5A cables</a>
+        <a href="hub-vs-dock.html">Hub vs dock</a>
+        <a href="hearsay.html">Unverified claims</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+    <main>
+
+      <article>
+        <h1>Do I need a 3A (60W) or 5A (100W / 240W) USB-C cable?</h1>
+        <p class="lede">The plug is the same shape. The cable behind it is not. USB-IF’s current compliance labels for USB-C to USB-C cables are 60 watts or 240 watts, and a high number printed on a store listing is not the same thing as either of those marks.</p>
+                <aside class="disclosure" aria-label="Affiliate disclosure">
+          <p><strong>Affiliate disclosure.</strong> Some links on this site may be affiliate links. If you buy through one, the site may earn a commission, at no extra cost to you. No affiliate links are live yet. Until the site owner enrolls in a program, product links are marked <span class="placeholder">[placeholder]</span> and point to <code class="ph">#AFFILIATE-PLACEHOLDER</code>. As an Amazon Associate I earn from qualifying purchases. <a href="about.html">About and full disclosure</a>.</p>
+        </aside>
+
+        <p data-claim="cables-01" data-page="cables-3a-5a.html">USB-IF’s <a href="https://www.usb.org/cable_connector">Cables and Connectors</a> page (opened November 27, 2026) is blunt about this: “All cables do not have the same capabilities.” It is the end user’s responsibility to select a certified cable with the capabilities needed for that setup. Using a certified cable “does not augment the capabilities” of the products at either end. A 240W-marked cable will not turn a small charger into a large one, and it will not make a phone draw more power than the phone will request.</p>
+
+        <h2>What USB-IF actually puts on a compliant cable</h2>
+        <p data-claim="cables-02" data-page="cables-3a-5a.html">To pass USB-IF’s compliance program, all USB-C to USB-C cable categories “must be labelled with either a power capability of 60W or 240W” using the appropriate power icon and/or logo. USB-IF now requires that label before compliance testing, and the policy extends to all USB-C to USB-C cables. That is from the same Cables and Connectors page, in the section on USB-C to USB-C cable logo requirements.</p>
+        <p data-claim="cables-03" data-page="cables-3a-5a.html">The same page gives a worked example of how the 60W mark relates to voltage and current: “a USB 20Gbps USB-C - USB-C cable that supports 20V at 3A must be marked with the Combined Performance and Power 20Gbps/60W logo.” Twenty volts times 3 amps is 60 watts; that arithmetic is just the example USB-IF chose. We are not saying every cable in a junk drawer was tested that way. This is only how USB-IF illustrates the 60W label.</p>
+        <p data-claim="cables-04" data-page="cables-3a-5a.html">Power and data are labeled separately. USB-IF requires a data-rate mark on USB-C to USB-C cables <em>except</em> High-Speed USB (USB 2.0) cables, which must have the power icon and may optionally add a USB 2.0 / High-Speed mark. The <a href="https://www.usb.org/sites/default/files/usb_type-c_cable_logo_usage_guidelines_20240903.pdf">USB Type-C Cable Logo Usage Guidelines</a> (a USB-IF PDF dated 2024, opened November 27, 2026) repeat the 20V-at-3A / 20Gbps/60W example, and they state that USB 2.0 Type-C 240W and 60W cables deliver data at up to 480 Mbps, but that this data rate is not required on the charging logos. In other words, a 240W mark tells you about power labeling, not about how fast a file will copy.</p>
+
+        <h2>Where 100W and 5A still appear</h2>
+        <p data-claim="cables-05" data-page="cables-3a-5a.html">People still shop for “100W cables” and “5A cables,” and those phrases are not invented: they come from an earlier Power Delivery generation. USB-IF’s <a href="https://www.usb.org/usb-charger-pd">USB Charger (USB Power Delivery)</a> page says that USB PD Revision 3.1, announced in 2021, is a major update enabling up to 240 watts over a full-featured USB Type-C cable and connector. “Prior to this update, USB PD was limited to 100W using a solution based on 20V using USB Type-C cables rated at 5A.” The USB Type-C specification was updated to Release 2.1 to define 240W cable requirements.</p>
+        <p data-claim="cables-06" data-page="cables-3a-5a.html">That same USB-IF page lists new fixed voltages in PD 3.1: 28 volts, 36 volts, and 48 volts “enable up to 140W, 180W and 240W power levels, respectively.” It also describes an adjustable voltage supply mode, in which the device being powered can request intermediate voltages between 15 volts and the charger’s maximum fixed voltage. Devices are meant to take only the power they require.</p>
+        <p data-claim="cables-07" data-page="cables-3a-5a.html">UL Solutions, in <a href="https://www.ul.com/insights/240w-usb-c-cable-performance-testing-and-safety-considerations">240W USB-C Cable Performance Testing and Safety Considerations</a> (opened November 27, 2026), describes the same shift and cites USB Type-C Cable and Connector Specification Revision 2.1, Table 3-1, plus USB-IF Compliance Updates. According to that UL article: USB-IF launched certification for the 240W USB-C Extended Power Range (EPR) cable in December 2021; “the 240W USB-C to USB-C Cable specification (48V, 5A) has replaced the 100W USB-C to USB-C Cable (20V, 5A)”; and “USB-IF has discontinued certification of all 100W USB-C to USB-C Cables effective December 22, 2021.” UL also writes that, under the new rules, USB-C cable assemblies “can only be rated 60W or 240W.” We attribute those table details and the December 22, 2021 date to UL’s article, which cites USB-IF, because we opened UL’s page and not the specification table itself.</p>
+        <p data-claim="cables-08" data-page="cables-3a-5a.html">You may still own, or see for sale, a cable marked 100W. That was the previous 20 volt / 5 amp class USB-IF describes. New USB-IF-certified USB-C to USB-C cables are supposed to carry a 60W or 240W mark. We are not saying an older 100W-marked cable stops working; we are saying it is not the current certification label.</p>
+
+        <h2>E-markers, in the documents we opened</h2>
+        <p data-claim="cables-09" data-page="cables-3a-5a.html">An e-marker is an electronic marker in a cable. USB-IF’s Cables and Connectors page tells testers that “for cables implemented with an E-marker,” they should refer to the USB Power Delivery Compliance Plan. UL’s article, summarizing the newer specification, lists as a key point that “Cable E-markers must be used in EPR cable assemblies” (that is, in the 240W class it is describing).</p>
+        <p data-claim="cables-10" data-page="cables-3a-5a.html">A older USB-IF lab document, <a href="https://www.usb.org/sites/default/files/E-Marker_Testing_Rev1.2.pdf">E-Marker Testing Methodology, Revision 1.2, February 24, 2017</a>, says USB Type-C to USB Type-C cable assemblies “are required to implement an E-Marker” with one stated exception: a “USB 2.0 Only USB Type-C to USB Type-C cable assembly with a current rating of 3A.” That document is from 2017, so it predates the 240W EPR program. We quote it as a 2017 test-methodology rule, not as a 2026 consumer FAQ. We did not, in the documents opened for this page, find a USB-IF sentence that says a missing e-marker silently caps charging at 60 watts with no warning. That circulating claim is not treated as fact here.</p>
+
+        <h2>How to choose, without inventing your device’s wattage</h2>
+        <p>Look up the charging power your device maker documents, then pick a cable class that can carry it.</p>
+        <ul>
+          <li data-claim="cables-11" data-page="cables-3a-5a.html">If that documented need fits the 60W USB-IF label (the class USB-IF illustrates as 20 volts at 3 amps), look for a USB-C to USB-C cable with the 60W mark. That is the current official name for that power class, not a marketplace “60W” in isolation.</li>
+          <li data-claim="cables-12" data-page="cables-3a-5a.html">If your device or dock is documented to need the higher Power Delivery range that used 5 amp / 100W cables, or the newer 240W EPR range (48 volts at 5 amps, in the UL article’s citation of the 2.1 specification), look for a cable with the 240W mark. For EPR, UL says e-markers must be used.</li>
+          <li data-claim="cables-13" data-page="cables-3a-5a.html">If you also need video or fast data, do not stop at the wattage mark. USB-IF requires a data-rate label on non-USB 2.0 USB-C to USB-C cables, and its logo guidelines say a 60W or 240W USB 2.0 cable may only offer up to 480 Mbps.</li>
+        </ul>
+        <p data-claim="cables-14" data-page="cables-3a-5a.html">If a listing uses some other power number as if it were a USB-IF cable class (something other than 60W or 240W, or an older 100W mark), treat the official 60W / 240W marks, and your device manual, as the reference. We are not certifying any store listing.</p>
+        <p>You may not need a new cable at all. If the cable that came with the device already charges it as the maker intended, USB-IF’s reminder still applies: the cable does not add capabilities the charger or the device do not have.</p>
+        <p><a href="#AFFILIATE-PLACEHOLDER">USB-C to USB-C cable with a USB-IF 60W power mark</a> <span class="placeholder">[placeholder: Amazon Associates, not live]</span>, if your device’s documented need fits that class.</p>
+        <p><a href="#AFFILIATE-PLACEHOLDER">USB-C to USB-C cable with a USB-IF 240W power mark</a> <span class="placeholder">[placeholder: Amazon Associates, not live]</span>, if your device or dock is documented to need the higher range.</p>
+
+        <h2>Sources</h2>
+        <ul class="sources">
+          <li><a href="https://www.usb.org/cable_connector">USB-IF: Cables and Connectors</a>: unequal cable capabilities; 60W or 240W USB-C to USB-C compliance labels; 20V at 3A example marked 20Gbps/60W; data-rate mark required except on USB 2.0 / High-Speed cables; e-marker cables referred to the PD compliance plan.</li>
+          <li><a href="https://www.usb.org/sites/default/files/usb_type-c_cable_logo_usage_guidelines_20240903.pdf">USB-IF: USB Type-C Cable Logo Usage Guidelines</a> (2024 PDF): same 20V/3A and 60W example; USB 2.0 60W and 240W cables deliver data at up to 480 Mbps, not required on charging logos.</li>
+          <li><a href="https://www.usb.org/usb-charger-pd">USB-IF: USB Charger (USB Power Delivery)</a>: PD 3.1 (announced 2021) up to 240W; previously 100W at 20V with 5A-rated cables; 28V / 36V / 48V enable up to 140W / 180W / 240W; adjustable voltage between 15V and the charger’s maximum fixed voltage.</li>
+          <li><a href="https://www.ul.com/insights/240w-usb-c-cable-performance-testing-and-safety-considerations">UL Solutions: 240W USB-C Cable Performance Testing and Safety Considerations</a>: EPR certification launched December 2021; e-markers required in EPR cable assemblies; 240W cable specified as 48V, 5A, replacing 100W (20V, 5A); 100W USB-C to USB-C certification discontinued December 22, 2021, citing USB-IF Compliance Updates and USB Type-C Specification Rev. 2.1 Table 3-1.</li>
+          <li><a href="https://www.usb.org/sites/default/files/E-Marker_Testing_Rev1.2.pdf">USB-IF: E-Marker Testing Methodology, Revision 1.2 (February 24, 2017)</a>: USB-C to USB-C assemblies required to implement an e-marker except a USB 2.0-only cable rated 3A.</li>
+        </ul>
+        <p class="updated">Sources opened November 27, 2026, America/New_York (ET). We have not tested cables ourselves.</p>
+      </article>
+
+    </main>
+    
+<footer class="site">
+  <p>Gremlins in the Wire: Why Your Cable Hates You. A small, plain guide to USB-C charging, cables, hubs, and docks. Sources for these pages were opened on November 27, 2026, America/New_York (ET). Nothing here is a lab test.</p>
+  <p><a href="index.html">Home</a> · <a href="about.html">About &amp; disclosure</a> · <a href="hearsay.html">Unverified claims</a></p>
+</footer>
+
+  </div>
+  <script src="js/flags.js" defer></script>
+</body>
+</html>

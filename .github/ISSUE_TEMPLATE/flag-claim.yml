@@ -1,0 +1,48 @@
+name: Flag a claim
+description: Report a possible error in a sourced statement on this site.
+title: "Flag: "
+labels:
+  - flag
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to flag a statement that may be wrong. Find the claim id
+        on the page (the data-claim value) or in claims.json. A link from the
+        site's trusted-source list (USB-IF, a manufacturer support page the
+        guides cite, or a recognized lab such as UL Solutions) is reviewed first.
+        Items on the unverified-claims page are never hidden automatically.
+  - type: input
+    id: claim_id
+    attributes:
+      label: Claim id
+      description: For example, slow-01, cables-05, or hearsay-01.
+      placeholder: slow-01
+    validations:
+      required: true
+  - type: dropdown
+    id: page
+    attributes:
+      label: Page
+      options:
+        - slow-charging.html
+        - cables-3a-5a.html
+        - hub-vs-dock.html
+        - hearsay.html
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Source URL
+      description: A page that contradicts or corrects the claim. Preferred sources are listed in sources.json.
+      placeholder: https://www.usb.org/
+    validations:
+      required: false
+  - type: textarea
+    id: explanation
+    attributes:
+      label: What is wrong
+      description: Describe the error in plain language. Quote the wording you think is wrong.
+    validations:
+      required: true

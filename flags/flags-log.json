@@ -1,0 +1,7 @@
+{
+  "as_of": "2026-11-27",
+  "timezone": "America/New_York",
+  "note": "Append-only history of flags and decisions, including per-claim and per-account counts. Ops file: not published on GitHub Pages.",
+  "flags": [],
+  "trusted_source_auto_hides": []
+}

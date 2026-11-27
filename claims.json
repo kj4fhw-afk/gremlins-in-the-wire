@@ -1,0 +1,259 @@
+{
+  "as_of": "2026-11-27",
+  "timezone": "America/New_York",
+  "note": "Each id matches a data-claim attribute in the HTML. Hearsay ids are never auto-hidden.",
+  "claims": [
+    {
+      "id": "slow-01",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Microsoft\u2019s first advice is to use the charger and cable that came with the device, or that were designed for it."
+    },
+    {
+      "id": "slow-02",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Microsoft lists possible Slow charger causes, including an incompatible or weak charger, the wrong port, an under-powered cable, debris in the port, and charging through a hub or dock."
+    },
+    {
+      "id": "slow-03",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Microsoft says charging while the PC is asleep or off can speed charging up, and that some chargers are proprietary."
+    },
+    {
+      "id": "slow-04",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "To charge faster, the PC, charger, and cable must support the industry standards and the power levels the PC requires. USB PD can charge at greater power levels."
+    },
+    {
+      "id": "slow-05",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Microsoft example: a PC that needs 12V and 3A will not get fastest charging from a 5V, 3A charger."
+    },
+    {
+      "id": "slow-06",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Microsoft writes that USB-C can support up to 5V, 3A, 15W, and that USB PD can charge faster. USB-IF: PD 3.1, announced in 2021, enables up to 240W."
+    },
+    {
+      "id": "slow-07",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Connect the charger to the USB-C charging port and clean the port if needed. Not every USB-C port is necessarily a charging port."
+    },
+    {
+      "id": "slow-08",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Microsoft lists an under-powered cable as a cause of slow charging. USB-IF: all cables do not have the same capabilities; a certified cable does not augment product capabilities."
+    },
+    {
+      "id": "slow-09",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Current USB-IF compliance labels for USB-C to USB-C cables are 60W or 240W, plus a data-rate mark except on USB 2.0 / High-Speed cables."
+    },
+    {
+      "id": "slow-10",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Microsoft lists charging through a hub or dock as a possible slow-charger cause, and says to connect USB4 or Alternate Mode accessories directly or to a compatible dock."
+    },
+    {
+      "id": "slow-11",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Anker A210B article dated June 1, 2026: up to 85W charging with a 100W PD charger because the hub requires 15W; a 30W charger leaves insufficient power for a laptop."
+    },
+    {
+      "id": "slow-12",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Anker says the A210B does not support Samsung PPS, so Samsung devices charge at standard speeds through that hub."
+    },
+    {
+      "id": "slow-13",
+      "page": "slow-charging.html",
+      "hearsay": false,
+      "summary": "Microsoft frames a faster charge while the PC is asleep or off in terms of a charger that may not meet the device\u2019s requirements."
+    },
+    {
+      "id": "cables-01",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "USB-IF: all cables do not have the same capabilities; a certified cable does not augment the capabilities of the products at either end."
+    },
+    {
+      "id": "cables-02",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "USB-IF compliance requires USB-C to USB-C cables to be labelled 60W or 240W."
+    },
+    {
+      "id": "cables-03",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "USB-IF example: a USB 20Gbps cable that supports 20V at 3A must be marked 20Gbps/60W."
+    },
+    {
+      "id": "cables-04",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "Power and data are labeled separately. USB 2.0 Type-C 60W and 240W cables deliver data at up to 480 Mbps, not required on charging logos."
+    },
+    {
+      "id": "cables-05",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "USB PD 3.1, announced in 2021, enables up to 240W. Previously USB PD was limited to 100W at 20V with 5A-rated cables. Type-C spec Release 2.1 defines 240W cable requirements."
+    },
+    {
+      "id": "cables-06",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "PD 3.1 fixed voltages: 28V, 36V, and 48V enable up to 140W, 180W, and 240W. Adjustable voltage supply between 15V and the charger\u2019s maximum fixed voltage."
+    },
+    {
+      "id": "cables-07",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "UL Solutions, citing USB-IF: 240W EPR certification launched December 2021; 240W cable is 48V, 5A, replacing 100W (20V, 5A); 100W USB-C to USB-C certification discontinued December 22, 2021."
+    },
+    {
+      "id": "cables-08",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "Older 100W-marked cables may still exist; new USB-IF-certified USB-C to USB-C cables are supposed to carry a 60W or 240W mark."
+    },
+    {
+      "id": "cables-09",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "UL: e-markers must be used in EPR (240W) cable assemblies. USB-IF refers e-marker cables to the PD Compliance Plan."
+    },
+    {
+      "id": "cables-10",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "USB-IF E-Marker Testing Methodology, Revision 1.2, February 24, 2017: USB-C to USB-C assemblies require an e-marker except a USB 2.0-only cable rated 3A."
+    },
+    {
+      "id": "cables-11",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "The 60W USB-IF label is the class illustrated as 20 volts at 3 amps."
+    },
+    {
+      "id": "cables-12",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "For the higher PD range that used 5A / 100W cables, or 240W EPR (48V at 5A in the UL citation), look for a 240W mark; UL says EPR cables need e-markers."
+    },
+    {
+      "id": "cables-13",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "USB-IF requires a data-rate label on non-USB 2.0 USB-C to USB-C cables; a 60W or 240W USB 2.0 cable may only offer up to 480 Mbps."
+    },
+    {
+      "id": "cables-14",
+      "page": "cables-3a-5a.html",
+      "hearsay": false,
+      "summary": "Power numbers other than 60W or 240W, or an older 100W mark, are not treated as current USB-IF cable classes on this page."
+    },
+    {
+      "id": "hub-01",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "Microsoft treats docks and hubs as a common place for USB-C problems, not as a single product category."
+    },
+    {
+      "id": "hub-02",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "Microsoft lists charging through an external hub or dock as a possible cause of slow charging or a battery warning."
+    },
+    {
+      "id": "hub-03",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "Anker A210B, dated June 1, 2026: up to 85W charging with a 100W PD charger because the hub requires 15W; a 30W charger leaves insufficient power for a laptop."
+    },
+    {
+      "id": "hub-04",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "Anker: the A210B does not support Samsung PPS, so Samsung devices charge at standard speeds through that hub."
+    },
+    {
+      "id": "hub-05",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "Microsoft: USB Type-C Alternate Modes (DisplayPort, MHL, HDMI, and Thunderbolt) require the PC, cable, and accessory to support the same mode; there is no setting to turn this on."
+    },
+    {
+      "id": "hub-06",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "Microsoft\u2019s checks for limited Alternate Mode include supporting the mode, connecting directly, and using the correct port; causes include connecting through a hub or dock."
+    },
+    {
+      "id": "hub-07",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "Microsoft: for USB4, use a manufacturer or certified USB4 cable, and connect a USB4 device or dock directly or only to USB4 docks."
+    },
+    {
+      "id": "hub-08",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "DisplayLink carries video over USB, which is a different path from DisplayPort, HDMI, or Thunderbolt Alternate Mode. Not every multi-port dock uses DisplayLink."
+    },
+    {
+      "id": "hub-09",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "DisplayLink documents host software for Windows 10 and 11, macOS, Android, and Ubuntu, including a reboot on Windows and macOS. The Ubuntu section we opened still describes Ubuntu 14.04.2 LTS."
+    },
+    {
+      "id": "hub-10",
+      "page": "hub-vs-dock.html",
+      "hearsay": false,
+      "summary": "Synaptics: download the DisplayLink driver on Windows, Mac, or Linux, use an app on Android, or use it out of the box on Chrome OS."
+    },
+    {
+      "id": "hearsay-01",
+      "page": "hearsay.html",
+      "hearsay": true,
+      "summary": "Circulating claim: a cable without an e-marker silently caps charging at 60W. Unverified."
+    },
+    {
+      "id": "hearsay-02",
+      "page": "hearsay.html",
+      "hearsay": true,
+      "summary": "Circulating claim: buy cables that say USB4 and you will be fine. Unverified."
+    },
+    {
+      "id": "hearsay-03",
+      "page": "hearsay.html",
+      "hearsay": true,
+      "summary": "Circulating claim: an iPhone 17 maxes out at about 40W, so any USB-C to USB-C cable should fast-charge it. Unverified."
+    },
+    {
+      "id": "hearsay-04",
+      "page": "hearsay.html",
+      "hearsay": true,
+      "summary": "Circulating claim: current Pixel phones only do up to 37W, which any cable should be able to do. Unverified."
+    },
+    {
+      "id": "hearsay-05",
+      "page": "hearsay.html",
+      "hearsay": true,
+      "summary": "Circulating claim: a cable labeled 67W is a USB cable class that should deliver 67 watts. Unverified."
+    }
+  ]
+}

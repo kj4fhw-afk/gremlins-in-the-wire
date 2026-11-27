@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-11-27",
+  "timezone": "America/New_York",
+  "note": "Tune thresholds here. The 3/2/1 auto-hide caps in existing_caps (approved 10:04 AM ET, 27 Nov 2026) apply to non-trusted flags. Trusted-source flags skip those throttles and use their own site-wide safety ceiling (see trusted_source_flags).",
+  "account_tiers": {
+    "source": "GitHub users API fields created_at, public_repos, and followers.",
+    "too_new_under_days": 30,
+    "too_new_effects": "Cannot auto-hide. Label needs-review.",
+    "established_min_days": 180,
+    "established_min_public_repos": 3,
+    "established_min_followers": 5,
+    "established_rule": "180+ days AND (public_repos >= established_min_public_repos OR followers >= established_min_followers).",
+    "established_effects": "Label established plus priority-review. The existing_caps auto-hide limits still apply to non-trusted flags. Trusted-source flags skip those caps and use the separate trusted-source ceiling.",
+    "new_or_thin_rule": "30 to 179 days old, or 180+ days with public_repos below established_min_public_repos AND followers below established_min_followers.",
+    "new_or_thin_effects": "The original strict caps in existing_caps apply to non-trusted flags.",
+    "account_free_channel_tier": "too_new",
+    "account_free_channel_note": "Any future flag channel with no GitHub (or other) account is treated as the strictest tier, which is too_new: no auto-hide, label needs-review."
+  },
+  "sourceless_or_untrusted_on_verified": {
+    "never_auto_hide": true,
+    "per_claim_including_current": {
+      "1": "needs-review",
+      "2": "logged-only",
+      "3_or_more": "auto-close-duplicate"
+    },
+    "per_account_including_current": {
+      "1": "follow_per_claim",
+      "2": "logged-only",
+      "3_or_more": "auto-close-duplicate"
+    },
+    "stacking": "Take the more restrictive outcome of the per-claim count and the per-account count. Then stack with strikes (see strikes); the stricter outcome wins."
+  },
+  "trusted_source_flags": {
+    "list": "sources.json (repo root, or site/sources.json in the box working copy)",
+    "skip_per_account_and_per_page_throttling": true,
+    "skip_regular_sitewide_cap": true,
+    "skip_note": "Memnoch's 10:05 rule: a flag citing a trusted source skips the existing_caps throttles (per-account 1/24h, per-page 2/24h, and the regular site-wide 3/24h count). It is labeled priority-review and may auto-hide even a verified claim. It is bounded only by auto_hide_ceiling_per_24h_sitewide (5 trusted-source auto-hides site-wide per 24h), plus the too-new (under 30 days) rule, three strikes, and Hearsay never-hide.",
+    "label": "priority-review",
+    "may_auto_hide_even_verified_claims": true,
+    "auto_hide_ceiling_per_24h_sitewide": 5,
+    "ceiling_status": "proposed_for_memnoch_confirm",
+    "ceiling_note": "Separate safety ceiling for trusted-source auto-hides, proposed for Memnoch to confirm. This is not the regular site-wide 3/24h cap, which applies only to non-trusted flags.",
+    "ceiling_if_reached": "Do not auto-hide. Still label priority-review (unless a stricter rule such as three strikes or too_new applies)."
+  },
+  "strikes": {
+    "rejected_flags_per_account_per_claim": 3,
+    "on_further_flags": "auto-close with a polite comment",
+    "stacking": "Stacks with the sourceless-repeat rules. The stricter outcome wins."
+  },
+  "hearsay": {
+    "never_auto_hidden": true
+  },
+  "existing_caps": {
+    "status": "Memnoch_approved_2026-11-27_10:04AM_ET",
+    "note": "These are the original strict caps, approved at 10:04 AM ET on 27 Nov 2026, for non-trusted flags. They apply to new or thin accounts and to established accounts. Trusted-source flags skip the 3/2/1 counts and use the separate trusted-source ceiling. The 30-day age floor, and Hearsay never-hide, still apply to every flag, including trusted-source flags.",
+    "site_wide_auto_hide_24h": 3,
+    "per_page_auto_hide_24h": 2,
+    "per_account_auto_hide_24h": 1,
+    "flagger_min_account_age_days_for_autohide": 30,
+    "hearsay_never_auto_hidden": true
+  }
+}

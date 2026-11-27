@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-11-27",
+  "timezone": "America/New_York",
+  "seed_rule": "Only domains or URL prefixes we actually opened and used, in the categories Memnoch named. Disclosure, style, and hearsay-only URLs are not on this list.",
+  "match_rule": "A flag URL matches if, after lowercasing the scheme and host, it equals or starts with a listed prefix. www and non-www hosts are listed separately when both were used.",
+  "sources": [
+    {
+      "prefix": "https://www.usb.org/",
+      "category": "standards",
+      "name": "USB Implementers Forum (USB-IF)",
+      "justification": "Primary standards body cited on the guides. Pages and PDFs opened 27 Nov 2026."
+    },
+    {
+      "prefix": "https://usb.org/",
+      "category": "standards",
+      "name": "USB Implementers Forum (USB-IF)",
+      "justification": "Same site, host without www, also opened 27 Nov 2026 (USB Charger / USB Power Delivery page)."
+    },
+    {
+      "prefix": "https://support.microsoft.com/",
+      "category": "manufacturer",
+      "name": "Microsoft Support",
+      "justification": "Manufacturer support pages cited for Windows USB-C charging, ports, hubs, docks, and Alternate Mode. Opened 27 Nov 2026."
+    },
+    {
+      "prefix": "https://service.anker.com/",
+      "category": "manufacturer",
+      "name": "Anker support",
+      "justification": "Manufacturer support article for the A210B hub, used as a dated, named example of passthrough power. Opened 27 Nov 2026."
+    },
+    {
+      "prefix": "https://support.displaylink.com/",
+      "category": "manufacturer",
+      "name": "DisplayLink Support",
+      "justification": "Manufacturer documentation for DisplayLink host software. Opened 27 Nov 2026."
+    },
+    {
+      "prefix": "https://www.synaptics.com/",
+      "category": "manufacturer",
+      "name": "Synaptics",
+      "justification": "Manufacturer page for DisplayLink operating-system support (Hot Desk). Opened 27 Nov 2026."
+    },
+    {
+      "prefix": "https://www.ul.com/",
+      "category": "labs",
+      "name": "UL Solutions",
+      "justification": "Recognized lab article citing USB-IF on 240W EPR cable certification. Opened 27 Nov 2026."
+    }
+  ],
+  "categories_with_no_seed_yet": [
+    {
+      "category": "testing",
+      "note": "No independent testing outlet (for example a product-review lab) was used as a source on the current guides, so none is listed. Add one only after a page actually cites it."
+    }
+  ]
+}

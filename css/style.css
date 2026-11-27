@@ -1,0 +1,268 @@
+/* Gremlins in the Wire: small static site. Relative assets only. */
+:root {
+  --paper: #f4efe6;
+  --paper-2: #ebe4d6;
+  --ink: #1b1714;
+  --ink-soft: #3f3832;
+  --copper: #8b4a2f;
+  --copper-dark: #6c3823;
+  --rule: #c9bba8;
+  --warn-bg: #f3e2c4;
+  --warn-ink: #5a3a10;
+  --card: #fffaf2;
+  --focus: #0f5c6b;
+  --max: 42rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 18px; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+  min-height: 100vh;
+}
+
+/* faint wire across the top */
+.wrap {
+  max-width: calc(var(--max) + 8rem);
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+header.site {
+  border-bottom: 2px solid var(--ink);
+  padding: 1.1rem 0 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+header.site .brand {
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  text-decoration: none;
+  color: var(--ink);
+  display: block;
+}
+
+header.site .brand h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.15rem;
+  line-height: 1.2;
+}
+
+header.site .tagline {
+  margin: 0;
+  font-style: italic;
+  color: var(--copper-dark);
+  font-size: 0.95rem;
+}
+
+header.site .deck {
+  margin: 0.55rem 0 0.8rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  max-width: 38rem;
+}
+
+nav.site {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+nav.site a {
+  color: var(--copper-dark);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+nav.site a:hover,
+nav.site a[aria-current="page"] {
+  border-bottom-color: var(--copper);
+  color: var(--ink);
+}
+
+main { max-width: var(--max); }
+
+article h1, .page-title {
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+  font-size: 1.85rem;
+  line-height: 1.2;
+  margin: 0 0 0.6rem;
+  letter-spacing: -0.02em;
+}
+
+.lede {
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+  font-size: 1.25rem;
+  margin: 1.7rem 0 0.55rem;
+}
+
+h3 {
+  font-size: 1.02rem;
+  margin: 1.2rem 0 0.4rem;
+  color: var(--copper-dark);
+}
+
+p, li { color: var(--ink); }
+p { margin: 0 0 0.85rem; }
+
+a { color: var(--copper-dark); }
+a:hover { color: var(--ink); }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.disclosure {
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--copper);
+  padding: 0.75rem 0.9rem;
+  margin: 0 0 1.4rem;
+  font-size: 0.88rem;
+}
+
+.disclosure p { margin: 0; }
+
+.placeholder,
+code.ph {
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 0.86em;
+  background: #efe6c9;
+  padding: 0.05em 0.3em;
+  border-radius: 2px;
+}
+
+.unverified-banner,
+.unverified-item .flag {
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+  border: 1px solid #c9a15a;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.unverified-banner {
+  display: block;
+  padding: 0.7rem 0.9rem;
+  margin: 0 0 1.2rem;
+}
+
+.unverified-item {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  padding: 0.9rem 1rem 0.7rem;
+  margin: 0 0 1rem;
+}
+
+.unverified-item .flag {
+  display: inline-block;
+  padding: 0.15rem 0.45rem;
+  margin: 0 0 0.45rem;
+}
+
+ul, ol { padding-left: 1.2rem; margin: 0 0 1rem; }
+li { margin: 0 0 0.4rem; }
+
+.chooser {
+  display: grid;
+  gap: 0.8rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.chooser a {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-bottom-width: 3px;
+  padding: 0.9rem 1rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.chooser a:hover {
+  border-color: var(--copper);
+}
+
+.chooser a strong {
+  display: block;
+  font-family: Georgia, Palatino, serif;
+  font-size: 1.12rem;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.chooser a span { color: var(--ink-soft); font-size: 0.95rem; }
+
+.sources {
+  margin-top: 2.2rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.92rem;
+}
+
+.sources li { margin-bottom: 0.45rem; }
+
+.updated, footer.site {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+footer.site {
+  max-width: var(--max);
+  margin-top: 2.5rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--rule);
+}
+
+blockquote {
+  margin: 0 0 1rem;
+  padding: 0.2rem 0 0.2rem 0.9rem;
+  border-left: 3px solid var(--rule);
+  color: var(--ink-soft);
+}
+
+.note {
+  background: var(--card);
+  border: 1px dashed var(--rule);
+  padding: 0.7rem 0.85rem;
+  font-size: 0.92rem;
+  margin: 0 0 1rem;
+}
+
+@media (max-width: 640px) {
+  html { font-size: 17px; }
+  header.site .brand h1 { font-size: 1.3rem; }
+  article h1, .page-title { font-size: 1.5rem; }
+}
+
+/* Hidden claims: flags.js hides [data-claim] entries listed in hidden-claims.json */
+.claim-hidden-note {
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+  border: 1px solid var(--rule);
+  padding: 0.7rem 0.9rem;
+  margin: 0.85rem 0;
+}
+[data-claim].is-hidden-claim[hidden] {
+  display: none;
+}

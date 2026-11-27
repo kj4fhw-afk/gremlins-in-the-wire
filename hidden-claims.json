@@ -1,0 +1,6 @@
+{
+  "as_of": "2026-11-27",
+  "timezone": "America/New_York",
+  "note": "Claims currently hidden from the live guides. Hearsay is never auto-hidden. Seeded empty. Served at the site root so js/flags.js can fetch hidden-claims.json.",
+  "claims": []
+}

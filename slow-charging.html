@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why is my USB-C device charging slowly? (Gremlins in the Wire)</title>
+  <meta name="description" content="A sourced diagnostic for slow USB-C charging: charger, cable, port, hub, or the computer.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="index.html">
+        <h1>Gremlins in the Wire</h1>
+        <p class="tagline">Why Your Cable Hates You</p>
+      </a>
+      <p class="deck">A small, plain directory of answers about USB-C charging, cables, hubs, and docks. Useful first, clever second.</p>
+      <nav class="site" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="slow-charging.html" aria-current="page">Slow charging</a>
+        <a href="cables-3a-5a.html">3A vs 5A cables</a>
+        <a href="hub-vs-dock.html">Hub vs dock</a>
+        <a href="hearsay.html">Unverified claims</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+    <main>
+
+            <article>
+        <h1>Why is my USB-C device charging slowly?</h1>
+        <p class="lede">Slow charging is usually a weak link in a chain: the charger, the cable, the port, a hub in the middle, or the computer using power as fast as it arrives. It is not a single cursed plug.</p>
+        <aside class="disclosure" aria-label="Affiliate disclosure">
+  <p><strong>Affiliate disclosure.</strong> Some links on this site may be affiliate links. If you buy through one, the site may earn a commission, at no extra cost to you. No affiliate links are live yet. Until the site owner enrolls in a program, product links are marked <span class="placeholder">[placeholder]</span> and point to <code class="ph">#AFFILIATE-PLACEHOLDER</code>. As an Amazon Associate I earn from qualifying purchases. <a href="about.html">About and full disclosure</a>.</p>
+</aside>
+        <p data-claim="slow-01" data-page="slow-charging.html">Microsoft’s Windows support pages treat this as a checklist, which is the right instinct. In <a href="https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows">Fix USB-C problems in Windows</a> and <a href="https://support.microsoft.com/en-us/windows/experience/power-battery/pc-is-charging-slowly-or-discharging-while-it-s-plugged-in">PC is charging slowly or discharging while it’s plugged in</a> (both opened November 27, 2026), the first advice is to use the charger and cable that came with the device, or that were designed for it. The notes below follow those pages. They are not lab results of our own.</p>
+
+        <h2>What Windows may be telling you</h2>
+        <div data-claim="slow-02" data-page="slow-charging.html">
+        <p>On a Windows PC, a “Slow charger” notification, or a battery icon with a warning, can appear when a slow charger is connected and the battery is discharging. In the “Slow charger” section, Microsoft lists these possible causes:</p>
+        <ul>
+          <li>The charger isn’t compatible with the PC.</li>
+          <li>The charger isn’t powerful enough.</li>
+          <li>The charger isn’t connected to a charging port on the PC.</li>
+          <li>The charging cable isn’t powerful enough, or doesn’t meet the power requirements, for the charger or the PC.</li>
+          <li>Dust or dirt in the USB-C port kept the charger from seating correctly.</li>
+          <li>The charger is connected through an external hub or dock.</li>
+        </ul>
+        </div>
+        <p data-claim="slow-03" data-page="slow-charging.html">The companion page about charging slowly while plugged in repeats several of those points and adds a useful experiment: to speed up charging, charge the PC while it is asleep or turned off. It also says some USB chargers, including some USB-C chargers, use a proprietary design, and that a PC might only be able to use a charger from that PC’s manufacturer. If your computer maker says that, follow the manual rather than a generic brick.</p>
+
+        <h2>1. Check the charger against what the computer needs</h2>
+        <p data-claim="slow-04" data-page="slow-charging.html">Both Microsoft pages say that to charge faster, the PC, the charger, and the cable must all support the industry standards, and that the charger and cable must support the power levels the PC requires. If the USB-C connector supports USB Power Delivery (USB PD), Microsoft says it can charge even faster, at greater power levels, than a basic USB-C connection.</p>
+        <p data-claim="slow-05" data-page="slow-charging.html">Microsoft’s example: if a PC requires 12 volts and 3 amps for its fastest charging, a 5 volt, 3 amp charger will not give the fastest charging. That is a mismatch example, not a claim about every laptop. Use the figures in your own device’s manual or maker support page. We are not inventing a wattage for your machine.</p>
+        <p data-claim="slow-06" data-page="slow-charging.html">On the “charging slowly while plugged in” page, Microsoft also writes that “USB-C can support up to 5V, 3A, 15W,” and then notes that if the connector supports USB Power Delivery it can charge faster and at higher power levels. We quote that wording as Microsoft’s. For what USB PD itself allows, the <a href="cables-3a-5a.html">cable page</a> cites USB-IF: USB PD Revision 3.1, announced in 2021, enables delivering up to 240 watts over a full-featured USB Type-C cable and connector.</p>
+        <p>If you need a replacement charger, pick a USB-C Power Delivery wall charger whose documented output meets what your device maker specifies. We are not naming a model.</p>
+        <p><a href="#AFFILIATE-PLACEHOLDER">USB-C Power Delivery wall charger, chosen to match your device maker’s documented requirements</a> <span class="placeholder">[placeholder: Amazon Associates, not live]</span>.</p>
+
+        <h2>2. Use the charging port, and look for lint</h2>
+        <p data-claim="slow-07" data-page="slow-charging.html">Microsoft’s slow-charger steps say to connect the charger to the USB-C <em>charging</em> port on the PC, and to use compressed air to clean the port if dust or dirt may be blocking a full insertion. Not every USB-C port on a computer is necessarily a charging port, and not every port supports the same features. If your laptop has more than one USB-C jack, the maker’s manual is the place to check which one is meant for the charger.</p>
+
+        <h2>3. The cable has to carry what the charger and computer agree on</h2>
+        <p data-claim="slow-08" data-page="slow-charging.html">Microsoft lists an under-powered cable as its own cause of slow charging. USB-IF, on its <a href="https://www.usb.org/cable_connector">Cables and Connectors</a> page, puts the same idea generally: “All cables do not have the same capabilities,” and it is the user’s responsibility to select a certified cable with the capabilities needed. A certified cable also “does not augment the capabilities” of the products it is plugged into. A good cable cannot make a 5 volt charger behave like a 12 volt charger.</p>
+        <p data-claim="slow-09" data-page="slow-charging.html">For current USB-IF compliance labeling of USB-C to USB-C cables, the official marks are 60W or 240W, and (except for USB 2.0 / High-Speed cables) a data-rate mark as well. That is covered, with sources, on the <a href="cables-3a-5a.html">3A vs 5A cable page</a>. Look for those marks rather than a wattage in a marketplace title.</p>
+        <p><a href="#AFFILIATE-PLACEHOLDER">USB-C to USB-C cable with a USB-IF 60W or 240W power mark appropriate to your device</a> <span class="placeholder">[placeholder: Amazon Associates, not live]</span>.</p>
+
+        <h2>4. Bypass the hub or dock as a test</h2>
+        <p data-claim="slow-10" data-page="slow-charging.html">Microsoft lists charging through an external hub or dock as a possible cause of the slow-charger warning. The same page also says, for USB4 devices and for display or Thunderbolt Alternate Mode accessories, to connect the device or dock directly to the PC (or only to a dock that supports the same features) rather than chaining through an incompatible hub.</p>
+        <p data-claim="slow-11" data-page="slow-charging.html">A large wall charger does not always mean the computer receives that much power through a hub. On June 1, 2026, Anker’s support article for one hub, the <a href="https://service.anker.com/ca/article-description/What-should-I-do-if-the-hub-s-USB-C-PD-port-is-charging-slowly-or-not-charging-at-all-A210B">A210B</a>, stated that this model’s USB-C PD port supports up to 85 watts of charging when connected with a 100 watt PD charger and a USB-C to USB-C cable, “as the hub itself requires 15W for operation.” If you use a 30 watt charger, the hub still consumes 15 watts, “leaving insufficient power to charge your laptop.” Those numbers are Anker’s, for that product, on that date. They are not a universal rule for every hub. They show why “100W charger” and “100W into the computer” can diverge once a hub is in the path.</p>
+        <p data-claim="slow-12" data-page="slow-charging.html">Anker also says the A210B does not support Samsung’s PPS (Programmable Power Supply) fast-charging protocol, so Samsung devices connected to it charge at standard speeds. If a phone is slow only through a hub, read that hub’s documentation. The <a href="hub-vs-dock.html">hub vs dock page</a> covers passthrough power and video in more detail.</p>
+        <p>If direct charging is fine and charging through the accessory is not, the accessory (or how it is powered) is the weak link. Anker’s A210B article walks through a similar isolation sequence for that hub.</p>
+
+        <h2>5. See whether the computer is using the power as it arrives</h2>
+        <p data-claim="slow-13" data-page="slow-charging.html">Microsoft’s advice to charge while the PC is asleep or turned off is a useful check. If the battery rises faster when the machine is idle or off than when you are working on it, the charger may be sharing its output with the computer’s workload. Microsoft frames this in terms of using a charger that does not meet the device’s requirements. We are not adding our own measurements.</p>
+
+        <h2>A short test plan, one change at a time</h2>
+        <ol>
+          <li>Start with the original charger and cable, on the computer’s charging port, with no hub in between. Clean the port if it looks dirty, as Microsoft suggests.</li>
+          <li>If that setup is still slow, try the same cable and port with the computer asleep or off.</li>
+          <li>If you have been charging through a hub or dock, repeat the test with the charger plugged directly into the computer.</li>
+          <li>Only after those steps, consider a charger or cable that matches the device maker’s documented requirements and, for the cable, a USB-IF 60W or 240W class that fits that requirement.</li>
+        </ol>
+        <p>If those tests point at a replacement, buy to a written spec, not a marketing title. The placeholders above are not product reviews, and they are not live store links.</p>
+
+        <div class="note">
+          <p>This page does not claim a wattage for your particular phone or laptop, does not rank chargers, and does not repeat forum theories about silent wattage caps or a specific phone’s maximum charge rate. Circulating claims we could not verify against a manufacturer or USB-IF page are collected separately and labeled unverified.</p>
+        </div>
+
+        <h2>Sources</h2>
+        <ul class="sources">
+          <li><a href="https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows">Microsoft Support: Fix USB-C problems in Windows</a>: slow-charger causes (compatibility, charger power, charging port, cable, debris, hub or dock); USB PD enabling higher power; 12V/3A versus 5V/3A example; USB4 and Alternate Mode advice to connect directly or to a compatible dock.</li>
+          <li><a href="https://support.microsoft.com/en-us/windows/experience/power-battery/pc-is-charging-slowly-or-discharging-while-it-s-plugged-in">Microsoft Support: PC is charging slowly or discharging while it’s plugged in</a>: use the charger and cable designed for the PC; possible proprietary chargers; charge while asleep or off; wording that USB-C can support up to 5V, 3A, 15W, and that USB PD can charge faster at higher power levels.</li>
+          <li><a href="https://www.usb.org/cable_connector">USB-IF: Cables and Connectors</a>: cables do not all have the same capabilities; the user must select an appropriate certified cable; a certified cable does not augment the product’s capabilities; USB-C to USB-C compliance labels are 60W or 240W.</li>
+          <li><a href="https://www.usb.org/usb-charger-pd">USB-IF: USB Charger (USB Power Delivery)</a>: USB PD Revision 3.1, announced in 2021, enables up to 240W over a full-featured USB Type-C cable and connector.</li>
+          <li><a href="https://service.anker.com/ca/article-description/What-should-I-do-if-the-hub-s-USB-C-PD-port-is-charging-slowly-or-not-charging-at-all-A210B">Anker support: A210B USB-C PD port charging slowly or not at all</a>: dated June 1, 2026; 100W charger and USB-C to USB-C cable, hub uses 15W, up to 85W charging; 30W charger left insufficient power for a laptop; no Samsung PPS on this hub; troubleshooting steps.</li>
+        </ul>
+        <p class="updated">Sources opened November 27, 2026, America/New_York (ET). We have not tested these devices ourselves.</p>
+      </article>
+
+    </main>
+    
+<footer class="site">
+  <p>Gremlins in the Wire: Why Your Cable Hates You. A small, plain guide to USB-C charging, cables, hubs, and docks. Sources for these pages were opened on November 27, 2026, America/New_York (ET). Nothing here is a lab test.</p>
+  <p><a href="index.html">Home</a> · <a href="about.html">About &amp; disclosure</a> · <a href="hearsay.html">Unverified claims</a></p>
+</footer>
+
+  </div>
+  <script src="js/flags.js" defer></script>
+</body>
+</html>

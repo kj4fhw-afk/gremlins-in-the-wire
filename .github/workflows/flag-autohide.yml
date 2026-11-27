@@ -1,0 +1,110 @@
+name: Flag autohide
+
+"on":
+  issues:
+    types: [opened]
+
+concurrency:
+  group: flag-autohide
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  process-flag:
+    if: contains(join(github.event.issue.labels.*.name, ','), 'flag')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Write the issue payload
+        run: |
+          python3 - << 'PY'
+          import json
+          import os
+          from pathlib import Path
+          ev = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+          Path("/tmp/issue.json").write_text(json.dumps(ev["issue"], indent=2) + "\n", encoding="utf-8")
+          PY
+
+      - name: Fetch the flagging account profile
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FLAGGER: ${{ github.event.issue.user.login }}
+        run: |
+          set -euo pipefail
+          curl -sS -f \
+            -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/users/${FLAGGER}" \
+            -o /tmp/github-user.json
+
+      - name: Apply flag rules
+        run: |
+          python3 process-flags.py \
+            --issue-file /tmp/issue.json \
+            --github-user-file /tmp/github-user.json \
+            --persist \
+            --out /tmp/decision.json
+
+      - name: Label, comment, and close if needed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          python3 - << 'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          decision = json.loads(Path("/tmp/decision.json").read_text(encoding="utf-8"))
+          issue = Path.cwd()  # unused; issue number comes from env
+          import os
+          number = os.environ["ISSUE"]
+
+          def run(args):
+              subprocess.check_call(args)
+
+          labels = []
+          for lab in decision.get("labels") or []:
+              if lab and lab not in labels:
+                  labels.append(lab)
+          for lab in labels:
+              subprocess.call(
+                  ["gh", "label", "create", lab, "--force", "--description", "Flag workflow label", "--color", "6b4f3a"],
+                  stdout=subprocess.DEVNULL,
+                  stderr=subprocess.DEVNULL,
+              )
+              run(["gh", "issue", "edit", number, "--add-label", lab])
+
+          comment = decision.get("comment")
+          if comment:
+              Path("/tmp/flag-comment.md").write_text(comment + "\n", encoding="utf-8")
+              run(["gh", "issue", "comment", number, "--body-file", "/tmp/flag-comment.md"])
+
+          if decision.get("auto_close"):
+              run(["gh", "issue", "close", number, "--reason", "not planned"])
+          PY
+
+      - name: Commit hidden claims and the flag log
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hidden-claims.json flags/flags-log.json
+          if git diff --staged --quiet; then
+            echo "No flag-state files to commit."
+            exit 0
+          fi
+          git commit -m "chore: apply flag decision from issue ${{ github.event.issue.number }}"
+          git push
