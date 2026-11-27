@@ -1,0 +1,37 @@
+name: Site problem
+description: Report a broken link, typo, or display bug. Use Flag a claim for a possible factual error.
+title: "Site problem: "
+labels:
+  - site-problem
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a broken link, typo, or display problem.
+        To report that a sourced statement may be wrong, use Flag a claim
+        and include the claim id. General questions belong in Discussions.
+  - type: dropdown
+    id: problem_type
+    attributes:
+      label: What kind of problem
+      options:
+        - Broken link
+        - Typo
+        - Display bug
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or URL
+      description: For example, slow-charging.html, or the full page address.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong
+      description: What you saw, and what you expected. For a typo, quote the wording. For a broken link, paste the link.
+    validations:
+      required: true

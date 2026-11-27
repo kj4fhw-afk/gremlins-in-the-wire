@@ -14,7 +14,10 @@ permissions:
 
 jobs:
   process-flag:
-    if: contains(join(github.event.issue.labels.*.name, ','), 'flag')
+    # Only issues with the exact label 'flag' (from Flag a claim).
+    # Topic suggestions and site-problem reports must not use that label.
+    # contains() on the labels array is an exact name match, not a substring.
+    if: contains(github.event.issue.labels.*.name, 'flag')
     runs-on: ubuntu-latest
     steps:
       - name: Check out the repository

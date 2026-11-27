@@ -234,6 +234,15 @@ def lookup_claim(claims: dict, claim_id: str) -> dict:
     return {}
 
 
+def issue_has_flag_label(issue: dict) -> bool:
+    """True only when the GitHub issue has the exact label 'flag'."""
+    for lab in issue.get("labels") or []:
+        name = lab if isinstance(lab, str) else (lab or {}).get("name")
+        if name == "flag":
+            return True
+    return False
+
+
 def event_from_issue(issue: dict, github_user: dict | None, claims: dict) -> dict:
     parsed = parse_issue_body(issue.get("body") or "")
     claim_id = (parsed.get("claim_id") or "").strip().lower()
@@ -537,9 +546,37 @@ def main() -> None:
         github_user = load_json(Path(args.github_user_file))
 
     if args.issue_file:
+        issue = load_json(Path(args.issue_file))
+        if not issue_has_flag_label(issue):
+            decision = {
+                "claim_id": "",
+                "page": None,
+                "account": ((issue.get("user") or {}).get("login")),
+                "url": None,
+                "trusted": False,
+                "is_verified": False,
+                "is_hearsay": False,
+                "tier": None,
+                "account_age_days": None,
+                "strikes_already": 0,
+                "labels": [],
+                "outcome": None,
+                "auto_hide": False,
+                "auto_close": False,
+                "comment": None,
+                "reasons": ["ignored_non_flag_issue"],
+                "cap_blocked": None,
+                "skipped": True,
+                "skip_reason": "not_a_flag_issue",
+                "at": (now or datetime.now(ET)).isoformat(),
+            }
+            text = json.dumps(decision, indent=2)
+            print(text)
+            if args.out:
+                Path(args.out).write_text(text + "\n", encoding="utf-8")
+            return
         claims_path = first_existing(root, "claims.json", "site/claims.json")
         claims = load_json(claims_path)
-        issue = load_json(Path(args.issue_file))
         event = event_from_issue(issue, github_user, claims)
     elif args.event:
         if args.event == "-":

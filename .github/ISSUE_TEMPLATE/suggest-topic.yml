@@ -1,0 +1,35 @@
+name: Suggest a topic
+description: Suggest a USB-C question or guide topic for the site.
+title: "Topic: "
+labels:
+  - topic
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a question or topic the site does not already cover.
+        If you think a published statement may be wrong, use Flag a claim
+        instead. For a typo, broken link, or display problem, use Site problem.
+        General questions belong in Discussions.
+  - type: input
+    id: topic
+    attributes:
+      label: Suggested topic or question
+      description: One sentence, as a search question or complaint if you can.
+      placeholder: Why does my phone charge slowly through a car USB-C port?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this would help
+      description: Who runs into this, and what is missing from the current guides.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or examples (optional)
+      description: Links to manufacturer pages, standards, or threads that show the question is real. Do not invent quotes or specs.
+    validations:
+      required: false
